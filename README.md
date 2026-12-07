@@ -1,19 +1,20 @@
-<p align="center">
-  <img src="src/ui/logo.svg" width="96" alt="GameHub logo">
-</p>
-
-<h1 align="center">GameHub</h1>
+<p align="center"><img src="docs/banner.png" alt="GameHub: every PC game you own, in one place" width="100%"></p>
 
 <p align="center">
-  <b>Every PC game you own, in one place.</b><br>
-  Steam · Epic · GOG · Xbox · EA · Ubisoft — one library, one click to play, plus a radar for free games.
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-7d8dff?style=for-the-badge">
+  <img alt="Electron" src="https://img.shields.io/badge/built%20with-Electron-b479ff?style=for-the-badge">
+  <img alt="Stores" src="https://img.shields.io/badge/stores-6-4ade80?style=for-the-badge">
 </p>
 
-<p align="center">
-  <img src="docs/screenshots/library.png" alt="GameHub library view" width="900">
-</p>
+<p align="center"><b>One window for Steam, Epic, GOG, Xbox, EA and Ubisoft.</b><br>See everything you own, launch or install with one click, and never miss a free game.</p>
 
-> The screenshots use a sample library, not a real account.
+<p align="center"><img src="docs/screenshots/library.png" alt="GameHub library view" width="900"></p>
+<p align="center"><sub>Screenshots use a sample library, not a real account.</sub></p>
+
+| | | |
+|:--|:--|:--|
+| **One library**<br>Every store, one cover-art grid | **One click**<br>Launch, Install, Open file location | **Free games radar**<br>What is free now, and when it ends |
+| **Instant start**<br>Cached library, quiet refresh | **Game info**<br>Description and latest updates | **Private by design**<br>Passwords never touch the app |
 
 ## Why
 
