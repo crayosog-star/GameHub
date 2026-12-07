@@ -1,0 +1,20 @@
+{
+  "name": "gamehub",
+  "productName": "GameHub",
+  "version": "1.0.0",
+  "description": "All your PC games (Steam, Epic, GOG, Xbox) in one place",
+  "main": "src/main.js",
+  "author": "GameHub",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "scan": "node tests/scan-real.js",
+    "test": "node tests/scanners.test.js && node tests/accounts.test.js",
+    "package": "node tools/package.js"
+  },
+  "devDependencies": {
+    "electron": "^45.2.3",
+    "rcedit": "^5.0.2"
+  }
+}

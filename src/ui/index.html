@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' file: data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<title>GameHub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="side">
+    <div class="brand"><img src="logo.svg" alt=""><div class="wordmark">Game<b>Hub</b></div></div>
+    <div class="sec">Library</div>
+    <div id="views"></div>
+    <div class="sec">Stores</div>
+    <div id="stores"></div>
+    <div class="grow"></div>
+    <div id="scanline" class="muted small"></div>
+    <button id="rescan" class="side-btn"><span class="ic" id="icRescan"></span>Rescan libraries</button>
+    <button id="settingsBtn" class="side-btn"><span class="ic" id="icAcct"></span>Accounts &amp; settings</button>
+  </aside>
+
+  <section id="content">
+    <div class="topbar">
+      <label class="search"><span class="ic" id="icSearch"></span><input id="search" type="search" placeholder="Search your games…" autocomplete="off"><kbd>Ctrl F</kbd></label>
+      <select id="sort" title="Sort">
+        <option value="name">Name A–Z</option>
+        <option value="recent">Recently played</option>
+        <option value="size">Size on disk</option>
+      </select>
+      <span id="count" class="muted"></span>
+    </div>
+    <div id="scroll">
+      <div id="recentWrap" hidden><h3>Recently played</h3><div id="recent"></div></div>
+      <h3 id="gridTitle">All games</h3>
+      <div id="grid"></div>
+      <div id="free" hidden></div>
+    </div>
+  </section>
+
+  <div id="scrim" hidden></div>
+  <aside id="detail" hidden></aside>
+</div>
+<div id="toast" hidden></div>
+
+<dialog id="settings">
+  <form method="dialog" id="settingsForm">
+    <h2>Accounts &amp; settings</h2>
+    <p class="muted">Installed games are found automatically. <b>Link your accounts</b> to also list everything you own. You sign in on each store's own page inside a window; GameHub never sees or stores your password.</p>
+    <div id="accounts"></div>
+    <p class="muted small">Xbox has no way to read your full library, so it shows installed games only. Epic, GOG, EA and Ubisoft are unofficial (like Heroic and Playnite) and could stop working if the store changes its site. EA and Ubisoft are best-effort.</p>
+    <details><summary class="muted small">Advanced: Steam Web API key (alternative to linking)</summary>
+      <label>Steam Web API key <span class="muted" id="keyState"></span>
+        <input id="apiKey" type="password" placeholder="Paste key (stored only on this PC)" autocomplete="off"></label>
+      <label>SteamID64 <input id="steamId" type="text" placeholder="auto-detected" autocomplete="off"></label>
+    </details>
+    <menu>
+      <button type="button" id="clearKey">Remove saved key</button>
+      <button type="button" id="settingsCancel">Close</button>
+      <button type="submit" value="save" class="primary">Save &amp; rescan</button>
+    </menu>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
